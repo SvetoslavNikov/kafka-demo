@@ -15,6 +15,8 @@ cd kafka_2.13-4.0.0
 
 ```bash
 rm -rf /tmp/kraft-combined-logs/*   # remove old KRaft logs
+bin/kafka-topics.sh --delete --topic your-topic --bootstrap-server localhost:9092 #delete completely a topic and all its messages
+#otherwise on start you will read old messages
 ```
 
 ### 3. **Generate new cluster ID**
