@@ -1,3 +1,4 @@
+COMMIT:  commit 29fb8730f4c0
 Here’s a **condensed step-by-step of what you did to install and run Kafka in WSL**, plus how to remove previous logs/IDs:
 
 ---

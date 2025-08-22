@@ -16,8 +16,8 @@ public class KafkaDemoApplication {
     @Bean
     CommandLineRunner commandLineRunner(KafkaTemplate<String, String> kafkaTemplate) {
         return args -> {
-            for (int i = 0; i < 10_000_000; i++) {
-//                Thread.sleep(1000);
+            for (int i = 0; i < 10; i++) {
+                Thread.sleep(1000);
 
                 kafkaTemplate.send("amigoscode", i + " hey again little kafka");
             }

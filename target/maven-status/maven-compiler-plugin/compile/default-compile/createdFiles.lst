@@ -1,1 +1,3 @@
+com/example/kafka_demo/config/KafkaConsumerConfig.class
+com/example/kafka_demo/KafkaListeners.class
 com/example/kafka_demo/config/KafkaProducerConfig.class
